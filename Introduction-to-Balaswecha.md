@@ -35,15 +35,15 @@ The remainder of the document talks about the technology and structure of Pencil
 
 
 
-**Videos**:
+### Videos:
 
 Videos are supplementary to applications. We do not create videos. Videos are added when there is a recommendation made by some teachers.
 
-**Quiz creation module (Quiz App)**:
+### Quiz creation module (Quiz App):
 
 Quiz is an application that gives the capability to a teacher (or anyone) to create a quiz. Once a quiz is created, it can be downloaded and then transferred to other computers running balaswecha.
 
-**Manuals**:
+### Manuals:
 
 Most of the applications in the BalaSwecha have manuals attached to them which briefly describe how that application can be used.
 *note:  working on audio (maybe video as well) manuals for future versions.
