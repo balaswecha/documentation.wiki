@@ -26,8 +26,8 @@ _Apps/Games_
 
 
 _Videos_
-1. http://patrickjmt.com/
-
-
+1. PatrickMT: https://www.youtube.com/channel/UCFe6jenM1Bc54qtBsIJGRZQ
+2. NCERT: https://www.youtube.com/channel/UCT0s92hGjqLX6p7qY9BBrSA
+3. 
 
    
