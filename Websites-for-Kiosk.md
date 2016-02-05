@@ -30,3 +30,5 @@ _Videos_
 
 1. PatrickMT: https://www.youtube.com/channel/UCFe6jenM1Bc54qtBsIJGRZQ
 2. NCERT: https://www.youtube.com/channel/UCT0s92hGjqLX6p7qY9BBrSA
+3. KhanAcademy: https://www.youtube.com/channel/UC4a-Gbdw7vOaccHmFo40b9g
+4. ArvindGuptaToys: https://www.youtube.com/channel/UCT7EcU7rC44DiS3RkfZzZMg
