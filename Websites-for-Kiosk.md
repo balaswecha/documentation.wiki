@@ -1,14 +1,14 @@
-1. https://www.khanacademy.org/
-2. http://www.ck12.org/
+1. http://www.ck12.org/
 3. http://ekalavya.it.iitb.ac.in/
-4. https://www.oercommons.org/
-5. http://ncert.nic.in/
+4. https://www.oercommons.org
 6. http://www.corestandards.org/
 7. http://www.open.edu/openlearnworks/
 
 **Math:**
+
 _Text:_
-1.http://mathworld.wolfram.com/
+
+1. http://mathworld.wolfram.com/
 2. Definition of terms and Formulas http://www.mathwords.com/
 3. http://dynamath.wikispaces.com/
 4. http://www.regentsprep.org/regents/math/algtrig/atm1/arclengthlesson.htm
@@ -17,6 +17,7 @@ _Text:_
 7. http://www.math-drills.com/
 
 _Apps/Games_
+
 1. Games : http://www.mathsisfun.com/
 2. Games and worksheets: http://www.sumdog.com/
 3. Puzzles: http://mathforum.org/dr.math/abt.drmath.html
@@ -26,8 +27,6 @@ _Apps/Games_
 
 
 _Videos_
+
 1. PatrickMT: https://www.youtube.com/channel/UCFe6jenM1Bc54qtBsIJGRZQ
 2. NCERT: https://www.youtube.com/channel/UCT0s92hGjqLX6p7qY9BBrSA
-3. 
-
-   
